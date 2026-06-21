@@ -1,6 +1,6 @@
 /**
  * ╔══════════════════════════════════════════════════════════════╗
- * ║           OCEAN BIRTHDAY — SEMUA PENGATURAN DI SINI         ║
+ * ║         OCEAN LOVE LETTER — SEMUA PENGATURAN DI SINI        ║
  * ║  Kamu HANYA perlu edit file ini. Tidak perlu buka file lain. ║
  * ╚══════════════════════════════════════════════════════════════╝
  *
@@ -108,7 +108,7 @@ const MEMORIES = [
 ];
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
-   7. UCAPAN ULANG TAHUN
+   7. PESAN CINTA
    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
    icon: wave | shell | star | compass | anchor | heart
    text: isi ucapannya                                            */
@@ -118,7 +118,7 @@ const WISHES = [
   { icon: "star",    text: "May every little wish of yours arrive right when you need it the most." },
   { icon: "compass", text: "Wherever this year takes you, I hope you always find your way back to the people who adore you." },
   { icon: "anchor",  text: "Stay grounded, stay grateful, and honestly, just stay as beautiful as you are right now." },
-  { icon: "heart",   text: "Happy birthday — cheers to another year of memories totally worth keeping." },
+  { icon: "heart",   text: "I love you — cheers to a lifetime of memories totally worth keeping." },
 ];
 
 /* ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

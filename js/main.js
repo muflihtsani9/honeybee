@@ -130,7 +130,7 @@
 
     const data = (SETTINGS.wishes && SETTINGS.wishes.length)
       ? SETTINGS.wishes
-      : [{ icon: 'heart', text: 'Happy birthday!' }];
+      : [{ icon: 'heart', text: 'I love you!' }];
 
     grid.innerHTML = data.map((w, i) => `
       <div class="wish-card" style="--d:${(i % 3) * 0.1}s">
